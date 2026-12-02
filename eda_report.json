@@ -1,0 +1,106 @@
+{
+  "episodes": 66,
+  "total_tokens": 1822454,
+  "tokens_per_episode": {
+    "p0": 8444,
+    "p25": 18176,
+    "p50": 24734,
+    "p75": 31543,
+    "p90": 47576,
+    "p100": 84883
+  },
+  "prefix_tokens": {
+    "p0": 3109,
+    "p25": 3285,
+    "p50": 3336,
+    "p75": 3401,
+    "p90": 3447,
+    "p100": 3628
+  },
+  "fit": {
+    "4096": 0,
+    "8192": 0,
+    "12288": 6,
+    "16384": 13,
+    "24576": 33,
+    "32768": 53
+  },
+  "tokens_by_role": {
+    "system": 184270,
+    "user": 35799,
+    "assistant": 318802,
+    "tool_result": 1283583
+  },
+  "supervised_tokens": 311947,
+  "supervised_share": 0.1711686550113199,
+  "supervised_per_episode": {
+    "p0": 844,
+    "p25": 2068,
+    "p50": 3296,
+    "p75": 5243,
+    "p90": 10892,
+    "p100": 22777
+  },
+  "chunking": {
+    "8192": {
+      "chunks": 366,
+      "tokens_processed": 2825825
+    },
+    "16384": {
+      "chunks": 158,
+      "tokens_processed": 2130297
+    }
+  },
+  "roundtrip_mismatches": [],
+  "unique_system_prompts": 5,
+  "by_repo": {
+    "packaging": {
+      "n": 21,
+      "median_tokens": 20159,
+      "supervised": 71698
+    },
+    "attrs": {
+      "n": 18,
+      "median_tokens": 25741,
+      "supervised": 86482
+    },
+    "tenacity": {
+      "n": 6,
+      "median_tokens": 23554,
+      "supervised": 27483
+    },
+    "click": {
+      "n": 20,
+      "median_tokens": 27466,
+      "supervised": 124090
+    },
+    "cli": {
+      "n": 1,
+      "median_tokens": 10479,
+      "supervised": 2194
+    }
+  },
+  "by_model": {
+    "stealth/space-bunny-alpha": 33,
+    "deepseek-v4.1-flash:free": 32,
+    "codestral-latest": 1
+  },
+  "by_split_label": {
+    "action_only": 56,
+    "research_only": 2,
+    "network_dependent": 1,
+    "legacy_unplanned": 6,
+    "quarantine_test_only": 1
+  },
+  "tool_calls": {
+    "bash": 943,
+    "read": 713,
+    "edit": 273,
+    "grep": 210,
+    "todo_write": 151,
+    "write": 18,
+    "glob": 2,
+    "todoread": 1
+  },
+  "near_duplicate_tickets": []
+}

@@ -1,0 +1,190 @@
+[
+  {
+    "label": "base",
+    "path": "Qwen/Qwen2.5-1.5B-Instruct",
+    "errors": [],
+    "merged_path": "Qwen/Qwen2.5-1.5B-Instruct",
+    "evalplus": {},
+    "lm_eval": {},
+    "bfcl": {
+      "categories": {
+        "irrelevance": {
+          "accuracy": 0.6541666666666667,
+          "correct": 157,
+          "total": 240
+        },
+        "multiple": {
+          "accuracy": 0.85,
+          "correct": 170,
+          "total": 200
+        },
+        "parallel": {
+          "accuracy": 0.705,
+          "correct": 141,
+          "total": 200
+        },
+        "parallel_multiple": {
+          "accuracy": 0.645,
+          "correct": 129,
+          "total": 200
+        },
+        "simple_java": {
+          "accuracy": 0.55,
+          "correct": 55,
+          "total": 100
+        },
+        "simple_javascript": {
+          "accuracy": 0.62,
+          "correct": 31,
+          "total": 50
+        },
+        "simple_python": {
+          "accuracy": 0.8675,
+          "correct": 347,
+          "total": 400
+        },
+        "live_irrelevance": {
+          "accuracy": 0.583710407239819,
+          "correct": 516,
+          "total": 884
+        },
+        "live_multiple": {
+          "accuracy": 0.5660018993352327,
+          "correct": 596,
+          "total": 1053
+        },
+        "live_parallel": {
+          "accuracy": 0.4375,
+          "correct": 7,
+          "total": 16
+        },
+        "live_parallel_multiple": {
+          "accuracy": 0.25,
+          "correct": 6,
+          "total": 24
+        },
+        "live_relevance": {
+          "accuracy": 0.875,
+          "correct": 14,
+          "total": 16
+        },
+        "live_simple": {
+          "accuracy": 0.6550387596899225,
+          "correct": 169,
+          "total": 258
+        }
+      },
+      "overall": {
+        "correct": 2338,
+        "total": 3641,
+        "rate": 0.6421312826146663
+      },
+      "non_live": {
+        "correct": 1030,
+        "total": 1390,
+        "rate": 0.7410071942446043
+      },
+      "live": {
+        "correct": 1308,
+        "total": 2251,
+        "rate": 0.5810750777432252
+      },
+      "macro": 0.6353013640716647
+    },
+    "tool_eval": {}
+  },
+  {
+    "label": "exp3",
+    "path": "runs/exp3/best",
+    "errors": [],
+    "merged_path": "runs/bfcl_full/exp3/merged",
+    "evalplus": {},
+    "lm_eval": {},
+    "bfcl": {
+      "categories": {
+        "irrelevance": {
+          "accuracy": 0.6333333333333333,
+          "correct": 152,
+          "total": 240
+        },
+        "multiple": {
+          "accuracy": 0.85,
+          "correct": 170,
+          "total": 200
+        },
+        "parallel": {
+          "accuracy": 0.7,
+          "correct": 140,
+          "total": 200
+        },
+        "parallel_multiple": {
+          "accuracy": 0.67,
+          "correct": 134,
+          "total": 200
+        },
+        "simple_java": {
+          "accuracy": 0.51,
+          "correct": 51,
+          "total": 100
+        },
+        "simple_javascript": {
+          "accuracy": 0.56,
+          "correct": 28,
+          "total": 50
+        },
+        "simple_python": {
+          "accuracy": 0.8575,
+          "correct": 343,
+          "total": 400
+        },
+        "live_irrelevance": {
+          "accuracy": 0.5576923076923077,
+          "correct": 493,
+          "total": 884
+        },
+        "live_multiple": {
+          "accuracy": 0.5707502374169041,
+          "correct": 601,
+          "total": 1053
+        },
+        "live_parallel": {
+          "accuracy": 0.375,
+          "correct": 6,
+          "total": 16
+        },
+        "live_parallel_multiple": {
+          "accuracy": 0.25,
+          "correct": 6,
+          "total": 24
+        },
+        "live_relevance": {
+          "accuracy": 0.875,
+          "correct": 14,
+          "total": 16
+        },
+        "live_simple": {
+          "accuracy": 0.627906976744186,
+          "correct": 162,
+          "total": 258
+        }
+      },
+      "overall": {
+        "correct": 2300,
+        "total": 3641,
+        "rate": 0.6316945893985169
+      },
+      "non_live": {
+        "correct": 1018,
+        "total": 1390,
+        "rate": 0.7323741007194244
+      },
+      "live": {
+        "correct": 1282,
+        "total": 2251,
+        "rate": 0.5695246557085739
+      },
+      "macro": 0.618244835014364
+    },
+    "tool_eval": {}
+  }
+]

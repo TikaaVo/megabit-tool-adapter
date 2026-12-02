@@ -1,0 +1,118 @@
+{
+ "results": {
+  "base": {
+   "val": {
+    "all": {
+     "nll": 1.1757834229977226,
+     "tokens": 32238
+    },
+    "call": {
+     "nll": 0.893193367612608,
+     "tokens": 24122
+    },
+    "prose": {
+     "nll": 2.015684562364727,
+     "tokens": 8116
+    },
+    "repo:attrs": {
+     "nll": 1.14707119576883,
+     "tokens": 5960
+    },
+    "repo:click": {
+     "nll": 1.1983854266789955,
+     "tokens": 25400
+    },
+    "repo:tenacity": {
+     "nll": 0.7168244033848234,
+     "tokens": 878
+    }
+   },
+   "test": {
+    "all": {
+     "nll": 0.91563518054413,
+     "tokens": 36031
+    },
+    "call": {
+     "nll": 0.808231704721894,
+     "tokens": 30340
+    },
+    "prose": {
+     "nll": 1.4882271716949185,
+     "tokens": 5691
+    },
+    "repo:packaging": {
+     "nll": 0.91563518054413,
+     "tokens": 36031
+    }
+   }
+  },
+  "tuned": {
+   "val": {
+    "all": {
+     "nll": 1.1110031801932903,
+     "tokens": 32238
+    },
+    "call": {
+     "nll": 0.8135516983726786,
+     "tokens": 24122
+    },
+    "prose": {
+     "nll": 1.9950747630001102,
+     "tokens": 8116
+    },
+    "repo:attrs": {
+     "nll": 1.0449146014732003,
+     "tokens": 5960
+    },
+    "repo:click": {
+     "nll": 1.1446541505348025,
+     "tokens": 25400
+    },
+    "repo:tenacity": {
+     "nll": 0.5861208140171199,
+     "tokens": 878
+    }
+   },
+   "test": {
+    "all": {
+     "nll": 0.8251437626328086,
+     "tokens": 36031
+    },
+    "call": {
+     "nll": 0.7109827969260096,
+     "tokens": 30340
+    },
+    "prose": {
+     "nll": 1.4337615280418192,
+     "tokens": 5691
+    },
+    "repo:packaging": {
+     "nll": 0.8251437626328086,
+     "tokens": 36031
+    }
+   }
+  }
+ },
+ "args": {
+  "root": ".",
+  "out": "runs/exp3",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "test_repo": "packaging",
+  "n_val": 5,
+  "seed": 42,
+  "include_ineligible": false,
+  "max_len": 12288,
+  "accum": 8,
+  "epochs": 2.0,
+  "lr": 5e-05,
+  "r": 16,
+  "repo_alpha": 0.5,
+  "tool_alpha": 0.5,
+  "name_weight": 4.0,
+  "calls_only": true,
+  "eval_every": 10,
+  "no_merge_assistant": false,
+  "dry_run": false,
+  "smoke": false
+ }
+}

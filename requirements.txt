@@ -1,0 +1,12 @@
+# exact versions used for the reported numbers
+torch==2.11.0
+transformers==5.24.1
+peft==0.22.0
+datasets==5.2.0
+evalplus==0.3.1
+lm-eval==0.4.13
+accelerate==1.16.0
+
+# BFCL runs in its own env (.venv-bfcl) because it pins its own stack:
+#   bfcl-eval==2026.3.23
+#   soundfile

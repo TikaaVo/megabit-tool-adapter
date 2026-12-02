@@ -1,0 +1,167 @@
+{
+ "episodes": {
+  "eligible": 43,
+  "train": 24,
+  "val": 5,
+  "test": 14,
+  "by_repo": {
+   "packaging": 14,
+   "tenacity": 6,
+   "attrs": 7,
+   "click": 16
+  }
+ },
+ "assistant_turns": {
+  "with_call": 1140,
+  "prose": 43
+ },
+ "calls": {
+  "bash": 599,
+  "read": 433,
+  "edit": 166,
+  "grep": 165,
+  "todo_write": 121,
+  "write": 12,
+  "todoread": 1
+ },
+ "args_used": {
+  "read": {
+   "file_path": 433,
+   "limit": 195,
+   "offset": 164,
+   "end_line": 2,
+   "start_line": 2
+  },
+  "grep": {
+   "output_mode": 165,
+   "path": 165,
+   "pattern": 165,
+   "context": 43,
+   "max_results": 12,
+   "include": 10,
+   "after_context": 7,
+   "before_context": 3,
+   "-n": 3,
+   "-i": 1,
+   "case_insensitive": 1
+  },
+  "todo_write": {
+   "todos": 121,
+   "item": 1,
+   "title": 1
+  },
+  "edit": {
+   "file_path": 166,
+   "new_string": 120,
+   "old_string": 120,
+   "edits": 46,
+   "end_line": 8,
+   "start_line": 8
+  },
+  "bash": {
+   "command": 599,
+   "description": 517,
+   "timeout": 34,
+   "background": 1
+  },
+  "write": {
+   "content": 12,
+   "file_path": 12
+  },
+  "todoread": {}
+ },
+ "declared_params": {
+  "read": [
+   "file_path",
+   "limit",
+   "offset"
+  ],
+  "glob": [
+   "limit",
+   "max_depth",
+   "path",
+   "pattern"
+  ],
+  "grep": [
+   "after_context",
+   "before_context",
+   "case_insensitive",
+   "context",
+   "file_type",
+   "include",
+   "max_results",
+   "multiline",
+   "offset",
+   "output_mode",
+   "path",
+   "pattern"
+  ],
+  "edit": [
+   "edits",
+   "end_line",
+   "file_path",
+   "new_string",
+   "old_string",
+   "replace_all",
+   "start_line"
+  ],
+  "write": [
+   "content",
+   "file_path"
+  ],
+  "bash": [
+   "background",
+   "command",
+   "description",
+   "timeout"
+  ],
+  "todo_write": [
+   "todos"
+  ],
+  "todoread": []
+ },
+ "unused_params": {
+  "read": [],
+  "glob": [
+   "limit",
+   "max_depth",
+   "path",
+   "pattern"
+  ],
+  "grep": [
+   "file_type",
+   "multiline",
+   "offset"
+  ],
+  "edit": [
+   "replace_all"
+  ],
+  "write": [],
+  "bash": [],
+  "todo_write": [],
+  "todoread": []
+ },
+ "out_of_schema": {
+  "test:packaging": "2/369",
+  "train:tenacity": "3/129",
+  "val:tenacity": "2/12"
+ },
+ "transitions": {
+  "bash->bash": 387,
+  "read->read": 229,
+  "read->bash": 80,
+  "bash->todo_write": 77,
+  "read->grep": 71,
+  "grep->read": 69,
+  "edit->bash": 58,
+  "bash->read": 58,
+  "edit->edit": 56,
+  "grep->grep": 52,
+  "read->edit": 38,
+  "todo_write->bash": 37,
+  "bash->grep": 34,
+  "bash->edit": 34,
+  "todo_write->edit": 33
+ },
+ "self_repeat_share": 0.5
+}
