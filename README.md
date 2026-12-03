@@ -1,7 +1,7 @@
 # megabit-trajectories: tool-calling fine-tune study
 
 A LoRA fine-tune of `Qwen/Qwen2.5-1.5B-Instruct` on
-[megabit-trajectories](https://huggingface.co/datasets/Sumama-Jameel/megabit-trajectories),
+[megabit-trajectories](https://huggingface.co/datasets/Sumama-Jameel/megabit-trajectories), using a Laptop RTX 5070 Ti with 12GB VRAM,
 evaluated for one question: **does this dataset make a model better at calling
 tools, without making it worse at writing code?**
 
